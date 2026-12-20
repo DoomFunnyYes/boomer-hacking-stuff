@@ -1,0 +1,4 @@
+-- name: Rom-Hack Template
+-- description: A template for making a rom-hack for sm64coopdx
+-- incompatible: romhack
+-- category: romhack
